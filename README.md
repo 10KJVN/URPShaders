@@ -1,4 +1,4 @@
-# [https://10kjvn.github.io/urpV2.html](https://10kjvn.github.io/urpV2.html)
+# [https://10kjvn.github.io/URP](https://10kjvn.github.io/projects/urp/)
 
 Blog post about first finished feature in here.
 This repository mainly serves as my sandbox to experiment w/ rendering features and shaders within URP.
